@@ -1,7 +1,8 @@
 {
   "name": "qonto-crm-truth",
+  "displayName": "CRM payment reality check",
   "version": "0.1.0",
-  "description": "CRM reality check for Qonto accounts. Reconciles CRM records (HubSpot or Airtable) with actual bank activity — flags \"closed-won\" deals that never generated cash, computes real revenue per client, LTV, observed average payment delay and an A/B/C payer reliability score, then, after an…",
+  "description": "CRM reality check for Qonto accounts. Reconciles CRM records (HubSpot or Airtable) with actual bank activity: flags \"closed-won\" deals that never generated cash, and computes real revenue per client, lifetime value, observed average payment delay and an A/B/C payer reliability score. After an entity matching that the user always confirms, and an explicit go, it writes those figures back into the CRM (HubSpot custom properties or Airtable columns). Read-only on the Qonto side.",
   "author": {
     "name": "seb",
     "url": "https://github.com/SebDeNoocode"
