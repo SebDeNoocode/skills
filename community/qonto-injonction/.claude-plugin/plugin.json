@@ -1,7 +1,8 @@
 {
   "name": "qonto-injonction",
+  "displayName": "Payment order court file",
   "version": "0.1.0",
-  "description": "Court-ready payment-order file builder for Qonto accounts (France). When reminders have failed, turns an unpaid client invoice into a ready-to-file \"injonction de payer\" dossier — CERFA 12946 form pre-filled field by field for the commercial court, late-payment interest computed (ECB refi + 10 pts…",
+  "description": "Court-ready payment-order file builder for Qonto accounts (France). When reminders have failed, turns an unpaid client invoice into a ready-to-file \"injonction de payer\" dossier: the CERFA 12946 form pre-filled field by field, late-payment interest and the €40 recovery indemnity computed, a numbered exhibit list built from Qonto receipts, and the competent court identified from the debtor's registered office. It first checks BODACC: if the debtor is in collective proceedings, no injunction is prepared and the skill points to a proof of claim instead. Read-only on the Qonto side.",
   "author": {
     "name": "seb",
     "url": "https://github.com/SebDeNoocode"
