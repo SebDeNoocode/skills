@@ -1,7 +1,8 @@
 {
   "name": "qonto-rebill",
+  "displayName": "Expense rebilling",
   "version": "0.1.0",
-  "description": "Recovers billable expenses from a Qonto account. Finds client-attributable transactions (client-named Qonto labels, teams, or history-assisted interactive attribution), groups them by client and period, inventories the receipts already attached to each transaction, explains the French \"disbursement…",
+  "description": "Recovers billable expenses from a Qonto account. Finds client-attributable transactions (client-named Qonto labels, teams, or interactive attribution helped by history), groups them by client and period, lists the receipts already attached to each transaction, and explains the French \"disbursement vs rebilled expense\" VAT choice without deciding for the user. It then drafts the rebill invoice line by line, with an optional 5-10% handling fee; the invoice stays a draft and is sent only after explicit confirmation.",
   "author": {
     "name": "seb",
     "url": "https://github.com/SebDeNoocode"
